@@ -18,7 +18,7 @@ CraftDock 是一个开源的 Minecraft 服务端管理器，提供终端界面�
 ## 仓库
 
 - [craftdock](https://github.com/CraftDock-MCSERVER/craftdock) — 主程序（TUI、daemon 与网页面板）
-- [官网与文档](https://server-core-mananger.github.io/projects/craftdock/)
+- [官网与文档](https://craftdock-mcserver.github.io/)
 
 ## 参与与反馈
 
